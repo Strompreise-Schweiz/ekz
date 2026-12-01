@@ -44,16 +44,14 @@
       "regional-fees-gemeinde-und-kantonalabgaben-94a342",
       "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
     ],
-    "note": "EKZ publishes three tariffs named Gemeinde- und Kantonalabgaben. The promotion fee of CHF 66.67 per month (321f8a) applies only above 500 MWh a year and is left out. The promotion fee of 0.16 Rp./kWh is listed under ZH, although EKZ charges it to all its customers (Tarifsammlung 2027), also in Menzingen (ZG). The tariffs of 2026 are the same as in 2027.",
-    "cantons": [
-      {
-        "canton": "ZH",
-        "tariffs": ["regional-fees-gemeinde-und-kantonalabgaben-94a342"],
-        "fixed": [],
-        "energy": [{"unit": "CHF_kWh", "value": 0.0016}],
-        "comments": ["Kantonale Abgaben ZH bis 500 MWh Jahresverbrauch"]
-      }
-    ],
+    "note": "EKZ publishes three tariffs named Gemeinde- und Kantonalabgaben. The promotion fee of CHF 66.67 per month (321f8a) applies only above 500 MWh a year and is left out. The promotion fee of 0.16 Rp./kWh (94a342) is listed under ZH, but EKZ charges it to all its customers (Tarifsammlung 2027), also in Menzingen (ZG), so it is in everywhere. The tariffs of 2026 are the same as in 2027.",
+    "everywhere": {
+      "tariffs": ["regional-fees-gemeinde-und-kantonalabgaben-94a342"],
+      "fixed": [],
+      "energy": [{"unit": "CHF_kWh", "value": 0.0016}],
+      "comments": ["Kantonale Abgaben ZH bis 500 MWh Jahresverbrauch"]
+    },
+    "cantons": [],
     "municipalities": [
       {
         "number": 12389,
@@ -186,6 +184,8 @@
     },
     "tariffs": "tariffs/2026.json",
     "days": null,
-    "notes": []
+    "notes": [
+      "the cantonal fees of regional-fees-gemeinde-und-kantonalabgaben-94a342 apply in the whole supply area (curation), so they are in everywhere and not under ZH"
+    ]
   }
 }
