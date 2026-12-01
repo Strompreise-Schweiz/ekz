@@ -10,7 +10,7 @@
     "value": "4",
     "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
   },
-  "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees depend on the municipality and are not included.",
+  "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
   "dsoName": "EKZ",
   "dsoNumber": 10153012345,
   "pricesExcludeVat": true,
@@ -24,8 +24,33 @@
     "windows": [],
     "dynamic": ["electricity", "grid"]
   },
-  "missing": ["regional_fees"],
-  "municipalities": [],
+  "missing": [],
+  "regionalFees": {
+    "tariffs": [
+      "regional-fees-gemeinde-und-kantonalabgaben-94a342",
+      "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
+    ],
+    "note": "EKZ publishes three tariffs named Gemeinde- und Kantonalabgaben. The promotion fee of CHF 66.67 per month (321f8a) applies only above 500 MWh a year and is left out. The promotion fee of 0.16 Rp./kWh is listed under ZH, although EKZ charges it to all its customers (Tarifsammlung 2027), also in Menzingen (ZG).",
+    "cantons": [
+      {
+        "canton": "ZH",
+        "tariffs": ["regional-fees-gemeinde-und-kantonalabgaben-94a342"],
+        "fixed": [],
+        "energy": [{"unit": "CHF_kWh", "value": 0.0016}],
+        "comments": ["Kantonale Abgaben ZH bis 500 MWh Jahresverbrauch"]
+      }
+    ],
+    "municipalities": [
+      {
+        "number": 12389,
+        "name": "Menzingen",
+        "tariffs": ["regional-fees-gemeinde-und-kantonalabgaben-2084c8"],
+        "fixed": [],
+        "energy": [{"unit": "CHF_kWh", "value": 0.0049}],
+        "comments": ["Gemeindeabgabe Menzingen"]
+      }
+    ]
+  },
   "components": {
     "electricity": {
       "basis": "suggested",
@@ -95,11 +120,11 @@
     }
   },
   "_meta": {
-    "schemaVersion": "2.0",
+    "schemaVersion": "3.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "5.0.0",
+      "version": "6.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2027.json",

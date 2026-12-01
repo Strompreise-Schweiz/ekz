@@ -17,7 +17,7 @@
     "year": "products/dynamisch-400d/2026.json",
     "notes": [],
     "pricesExcludeVat": true,
-    "integrated": "sum of the prices per kWh of electricity, grid and regional_fees"
+    "integrated": "sum of the prices per kWh of electricity and grid; add the regional fees of your location from the product year"
   },
   "prices": [
     {"start_timestamp":"2026-11-11T00:00:00+01:00","end_timestamp":"2026-11-11T00:15:00+01:00","electricity":[{"unit":"CHF_m","value":3},{"unit":"CHF_kWh","value":0.09917}],"grid":[{"unit":"CHF_m","value":0},{"unit":"CHF_kWh","value":0.09799}],"metering":[{"unit":"CHF_m","value":5}],"integrated":[{"unit":"CHF_kWh","value":0.19716}]},

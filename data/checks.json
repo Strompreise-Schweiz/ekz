@@ -332,19 +332,14 @@
       "dynamic": [],
       "days": 0,
       "incomplete": [],
-      "notes": [
-        "regional fees in neither the total nor the municipalities: regional-fees-gemeinde-und-kantonalabgaben-321f8a",
-        "the total is without municipal fees: add those of your municipality from municipalities"
-      ]
+      "notes": []
     },
     {
       "id": "dynamisch-400d",
       "year": 2026,
       "default": false,
       "status": "suggested",
-      "missing": [
-        "regional_fees"
-      ],
+      "missing": [],
       "dynamic": [
         "electricity",
         "grid"
@@ -369,19 +364,14 @@
       "dynamic": [],
       "days": 0,
       "incomplete": [],
-      "notes": [
-        "regional fees in neither the total nor the municipalities: regional-fees-gemeinde-und-kantonalabgaben-321f8a",
-        "the total is without municipal fees: add those of your municipality from municipalities"
-      ]
+      "notes": []
     },
     {
       "id": "dynamisch-400d-cluster-1",
       "year": 2027,
       "default": false,
       "status": "suggested",
-      "missing": [
-        "regional_fees"
-      ],
+      "missing": [],
       "dynamic": [
         "electricity",
         "grid"
@@ -398,9 +388,7 @@
       "year": 2027,
       "default": false,
       "status": "suggested",
-      "missing": [
-        "regional_fees"
-      ],
+      "missing": [],
       "dynamic": [
         "electricity",
         "grid"
@@ -417,9 +405,7 @@
       "year": 2027,
       "default": false,
       "status": "suggested",
-      "missing": [
-        "regional_fees"
-      ],
+      "missing": [],
       "dynamic": [
         "electricity",
         "grid"
@@ -436,9 +422,7 @@
       "year": 2027,
       "default": false,
       "status": "suggested",
-      "missing": [
-        "regional_fees"
-      ],
+      "missing": [],
       "dynamic": [
         "electricity",
         "grid"
