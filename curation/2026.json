@@ -20,14 +20,10 @@
         }
       },
       "regionalFees": {
-        "tariffs": [
-          "regional-fees-gemeinde-und-kantonalabgaben-94a342",
-          "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
+        "optional": [
+          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
         ],
-        "everywhere": [
-          "regional-fees-gemeinde-und-kantonalabgaben-94a342"
-        ],
-        "note": "EKZ publishes three tariffs named Gemeinde- und Kantonalabgaben. The promotion fee of CHF 66.67 per month (321f8a) applies only above 500 MWh a year and is left out. The promotion fee of 0.16 Rp./kWh (94a342) is listed under ZH, but EKZ charges it to all its customers (Tarifsammlung 2027), also in Menzingen (ZG), so it is in everywhere. The tariffs of 2026 are the same as in 2027."
+        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
       }
     },
     {
@@ -41,14 +37,10 @@
         "metering": "metering-messung-direkt-netzebene-7"
       },
       "regionalFees": {
-        "tariffs": [
-          "regional-fees-gemeinde-und-kantonalabgaben-94a342",
-          "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
+        "optional": [
+          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
         ],
-        "everywhere": [
-          "regional-fees-gemeinde-und-kantonalabgaben-94a342"
-        ],
-        "note": "EKZ publishes three tariffs named Gemeinde- und Kantonalabgaben. The promotion fee of CHF 66.67 per month (321f8a) applies only above 500 MWh a year and is left out. The promotion fee of 0.16 Rp./kWh (94a342) is listed under ZH, but EKZ charges it to all its customers (Tarifsammlung 2027), also in Menzingen (ZG), so it is in everywhere. The tariffs of 2026 are the same as in 2027."
+        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
       }
     }
   ]

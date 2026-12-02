@@ -29,7 +29,9 @@ Everything is listed in `https://data.strompreise-schweiz.ch/ekz/index.json`.
 Start here. A product is what a customer pays, excluding VAT. `total` holds energy, grid and metering:
 `total.fixed` the prices per month, `total.windows` the prices per kWh by time of day. The regional
 fees depend on where the customer lives and come on top: `regionalFees.cantons` and
-`regionalFees.municipalities`, add the entry of your canton and of your municipality.
+`regionalFees.municipalities` list the entries of your canton and of your municipality as published.
+Entries with different names are different fees and add up; entries with the same name are variants,
+pay one. `optional` marks what a household usually does not pay.
 
 | Product | Years | Stable URL |
 |---|---|---|
@@ -40,10 +42,9 @@ fees depend on where the customer lives and come on top: `regionalFees.cantons` 
 The standard product is what a household in the basic supply gets without choosing anything. All
 products are proposals (`"status": "suggested"`) until checked against the EKZ price sheet.
 
-EKZ lists its promotion fee of 0.16 Rp./kWh under the canton of Zurich, although its price sheet
-charges it to all its customers, also in Menzingen (ZG). So the products have it in
-`regionalFees.everywhere`, which every customer adds. Menzingen adds its own fee of 0.49 Rp./kWh.
-The promotion fee of CHF 66.67 per month applies only above 500 MWh a year and is not in the products.
+EKZ lists two cantonal fees for Zurich: 0.16 Rp./kWh up to 500 MWh a year, and CHF 66.67 per month
+above, which is `optional`. Menzingen (ZG) has its own fee of 0.49 Rp./kWh; EKZ lists no cantonal fee
+for Zug.
 
 A dynamic product also has every component per quarter hour, in the format of HDN 2025, chapter 7.4:
 `https://data.strompreise-schweiz.ch/ekz/products/<id>/latest.json` holds today and, once published,
