@@ -48,25 +48,25 @@
         "id": "electricity-dynamic",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_dynamic",
         "enabled": true,
-        "days": 30,
+        "days": 31,
         "first": "2026-11-08",
-        "last": "2026-12-07"
+        "last": "2026-12-08"
       },
       {
         "id": "grid-400d",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D_inclFees",
         "enabled": true,
-        "days": 29,
+        "days": 30,
         "first": "2026-11-08",
-        "last": "2026-12-06"
+        "last": "2026-12-07"
       },
       {
         "id": "integrated-400d",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=integrated_400D",
         "enabled": true,
-        "days": 29,
+        "days": 30,
         "first": "2026-11-08",
-        "last": "2026-12-06"
+        "last": "2026-12-07"
       },
       {
         "id": "grid-400d-cluster-1",
@@ -113,30 +113,39 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400l-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400ls-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16l-sdl-stromreserve-solidarisierte-kosten-bundesab-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16ls-sdl-stromreserve-solidarisierte-kosten-bundesa-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2026-01-01"
+          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2026-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -174,30 +183,39 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400l-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400ls-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16l-sdl-stromreserve-solidarisierte-kosten-bundesab-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16ls-sdl-stromreserve-solidarisierte-kosten-bundesa-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2027-01-01"
+          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2027-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -233,10 +251,10 @@
         "2026/electricity-ekz-energie-dynamisch",
         "2027/electricity-ekz-energie-dynamisch"
       ],
-      "days": 30,
+      "days": 31,
       "incomplete": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "issues": [
             "96 of 96 intervals have no price per kWh"
           ]
@@ -249,14 +267,14 @@
       "tariffs": [
         "2026/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 29,
+      "days": 30,
       "incomplete": [],
       "withoutTariff": []
     },
     {
       "id": "integrated-400d",
       "tariffs": [],
-      "days": 29,
+      "days": 30,
       "incomplete": [],
       "withoutTariff": [
         "2026-11-08",
@@ -287,7 +305,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ]
     },
     {
@@ -332,7 +351,6 @@
       "id": "standard",
       "year": 2026,
       "default": true,
-      "status": "suggested",
       "missing": [],
       "dynamic": [],
       "days": 0,
@@ -343,16 +361,15 @@
       "id": "dynamisch-400d",
       "year": 2026,
       "default": false,
-      "status": "suggested",
       "missing": [],
       "dynamic": [
         "electricity",
         "grid"
       ],
-      "days": 29,
+      "days": 30,
       "incomplete": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "issues": [
             "no day prices of grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
           ]
@@ -364,7 +381,6 @@
       "id": "standard",
       "year": 2027,
       "default": true,
-      "status": "suggested",
       "missing": [],
       "dynamic": [],
       "days": 0,
@@ -375,7 +391,6 @@
       "id": "dynamisch-400d-cluster-1",
       "year": 2027,
       "default": false,
-      "status": "suggested",
       "missing": [],
       "dynamic": [
         "electricity",
@@ -392,7 +407,6 @@
       "id": "dynamisch-400d-cluster-2",
       "year": 2027,
       "default": false,
-      "status": "suggested",
       "missing": [],
       "dynamic": [
         "electricity",
@@ -409,7 +423,6 @@
       "id": "dynamisch-400d-cluster-3",
       "year": 2027,
       "default": false,
-      "status": "suggested",
       "missing": [],
       "dynamic": [
         "electricity",
@@ -426,7 +439,6 @@
       "id": "dynamisch-400d-cluster-4",
       "year": 2027,
       "default": false,
-      "status": "suggested",
       "missing": [],
       "dynamic": [
         "electricity",

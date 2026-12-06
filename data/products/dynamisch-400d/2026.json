@@ -3,7 +3,6 @@
   "id": "dynamisch-400d",
   "name": "EKZ Energie Dynamisch + EKZ Netz 400D",
   "year": 2026,
-  "status": "suggested",
   "default": false,
   "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
   "dsoName": "EKZ",
@@ -137,11 +136,11 @@
     }
   },
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2026.json",

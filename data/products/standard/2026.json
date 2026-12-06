@@ -3,7 +3,6 @@
   "id": "standard",
   "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST",
   "year": 2026,
-  "status": "suggested",
   "default": true,
   "note": "Electricity and grid are the tariffs EKZ marks with standardBasegroup. Metering and fees are proposed, not yet checked against the price sheet.",
   "dsoName": "EKZ",
@@ -199,11 +198,11 @@
     }
   },
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2026.json",

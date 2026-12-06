@@ -3,11 +3,11 @@
   "dsoName": "EKZ",
   "dsoNumber": 10153012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -1113,13 +1113,11 @@
           "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
         ],
         "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
-      },
-      "status": "suggested"
+      }
     },
     {
       "id": "dynamisch-400d",
       "name": "EKZ Energie Dynamisch + EKZ Netz 400D",
-      "status": "suggested",
       "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
       "components": {
         "electricity": {
