@@ -1,5 +1,5 @@
 {
-  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with products: the default product is what a household pays without choosing anything.",
+  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with tariffs: basicSupply of a yearly file names the tariffs of a household in the basic supply.",
   "organization": "EKZ (Elektrizitätswerke des Kantons Zürich)",
   "slug": "ekz",
   "vse_id": "CH10153012345",
@@ -9,69 +9,6 @@
   "repository": "https://github.com/Strompreise-Schweiz/ekz",
   "site": "https://data.strompreise-schweiz.ch/ekz/",
   "checks": "https://data.strompreise-schweiz.ch/ekz/checks.json",
-  "products": [
-    {
-      "id": "standard",
-      "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST",
-      "default": [
-        2026,
-        2027
-      ],
-      "years": {
-        "2026": "https://data.strompreise-schweiz.ch/ekz/products/standard/2026.json",
-        "2027": "https://data.strompreise-schweiz.ch/ekz/products/standard/2027.json"
-      },
-      "days": null
-    },
-    {
-      "id": "dynamisch-400d",
-      "name": "EKZ Energie Dynamisch + EKZ Netz 400D",
-      "default": [],
-      "years": {
-        "2026": "https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d/2026.json"
-      },
-      "days": {
-        "latest": "https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d/latest.json",
-        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/products/dynamisch-400d/{year}/{date}.json"
-      }
-    },
-    {
-      "id": "dynamisch-400d-cluster-1",
-      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 1",
-      "default": [],
-      "years": {
-        "2027": "https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d-cluster-1/2027.json"
-      },
-      "days": null
-    },
-    {
-      "id": "dynamisch-400d-cluster-2",
-      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 2",
-      "default": [],
-      "years": {
-        "2027": "https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d-cluster-2/2027.json"
-      },
-      "days": null
-    },
-    {
-      "id": "dynamisch-400d-cluster-3",
-      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 3",
-      "default": [],
-      "years": {
-        "2027": "https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d-cluster-3/2027.json"
-      },
-      "days": null
-    },
-    {
-      "id": "dynamisch-400d-cluster-4",
-      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 4",
-      "default": [],
-      "years": {
-        "2027": "https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d-cluster-4/2027.json"
-      },
-      "days": null
-    }
-  ],
   "tariffs": {
     "current": "https://data.strompreise-schweiz.ch/ekz/tariffs/current.json",
     "years": {
