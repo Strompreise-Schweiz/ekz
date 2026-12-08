@@ -1,5 +1,5 @@
 {
-  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE and SmartGridready conformance does not block anything.",
   "utility": "EKZ (Elektrizitätswerke des Kantons Zürich)",
   "slug": "ekz",
   "summary": {
@@ -11,6 +11,10 @@
   "vseDefinitions": {
     "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
     "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "smartgridreadyDefinitions": {
+    "v1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/smartgridready/dynamic_tariff_vse_openapi_v1.yaml",
+    "v2": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/smartgridready/dynamic_tariff_vse_openapi_v2.yaml"
   },
   "sources": {
     "tariffs": [
@@ -50,7 +54,33 @@
         "enabled": true,
         "days": 32,
         "first": "2026-11-08",
-        "last": "2026-12-09"
+        "last": "2026-12-09",
+        "smartgridready": {
+          "v1": {
+            "valid": 32,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 32,
+            "latest": {
+              "valid": false,
+              "errors": 97,
+              "summary": [
+                {
+                  "path": "prices/*/electricity",
+                  "message": "must be object",
+                  "count": 97
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "grid-400d",
@@ -58,7 +88,33 @@
         "enabled": true,
         "days": 31,
         "first": "2026-11-08",
-        "last": "2026-12-08"
+        "last": "2026-12-08",
+        "smartgridready": {
+          "v1": {
+            "valid": 31,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 31,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/grid",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "integrated-400d",
@@ -66,7 +122,33 @@
         "enabled": true,
         "days": 31,
         "first": "2026-11-08",
-        "last": "2026-12-08"
+        "last": "2026-12-08",
+        "smartgridready": {
+          "v1": {
+            "valid": 31,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 31,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/integrated",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "grid-400d-cluster-1",
@@ -260,6 +342,7 @@
           ]
         }
       ],
+      "notes": [],
       "withoutTariff": []
     },
     {
@@ -269,6 +352,7 @@
       ],
       "days": 31,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": []
     },
     {
@@ -276,6 +360,7 @@
       "tariffs": [],
       "days": 31,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": [
         "2026-11-08",
         "2026-11-09",
@@ -317,6 +402,7 @@
       ],
       "days": 0,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": []
     },
     {
@@ -326,6 +412,7 @@
       ],
       "days": 0,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": []
     },
     {
@@ -335,6 +422,7 @@
       ],
       "days": 0,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": []
     },
     {
@@ -344,6 +432,7 @@
       ],
       "days": 0,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": []
     }
   ],
