@@ -21,34 +21,25 @@ Everything is listed in `https://data.strompreise-schweiz.ch/ekz/index.json`.
 | `curation/<year>.json` | corrections and products, each with a reason | a person |
 | `data/sources/` | the files of EKZ, unchanged: `ekz-all.json` and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected, with the day prices of the dynamic tariffs | GitHub Actions |
-| `data/products/` | what a customer pays: every component and the total | GitHub Actions |
 | [`data/checks.json`](data/checks.json) | what is wrong with all of the above | GitHub Actions |
 
 ## What a household pays
 
-Start here. A product is what a customer pays, excluding VAT. `total` holds energy, grid and metering:
-`total.fixed` the prices per month, `total.windows` the prices per kWh by time of day. The regional
-fees depend on where the customer lives and come on top: `regionalFees.cantons` and
-`regionalFees.municipalities` list the entries of your canton and of your municipality as published.
-Entries with different names are different fees and add up; entries with the same name are variants,
-pay one. `optional` marks what a household usually does not pay.
+Start with `basicSupply` in `https://data.strompreise-schweiz.ch/ekz/tariffs/<year>.json`. It names the
+tariffs of a household in the basic supply: electricity, grid, metering and regional fees. Nothing is
+summed. A household pays these tariffs, with every fee entry for its canton and its municipality.
+`from` says who states it: `utility` is the mark `standardBasegroup`, `project` is this project.
 
-| Product | Years | Stable URL |
-|---|---|---|
-| **Standard product**: EKZ Energie Erneuerbar + EKZ Netz 400ST | 2026, 2027 | `https://data.strompreise-schweiz.ch/ekz/products/standard/<year>.json` |
-| EKZ Energie Dynamisch + EKZ Netz 400D | 2026 | `https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d/<year>.json` |
-| EKZ Energie Dynamisch + EKZ Netz 400D Cluster 1 to 4 | 2027 | `https://data.strompreise-schweiz.ch/ekz/products/dynamisch-400d-cluster-<n>/<year>.json` |
+| Basic supply | Years |
+|---|---|
+| EKZ Energie Erneuerbar + EKZ Netz 400ST | 2026, 2027 |
 
-The standard product is what a household in the basic supply gets without choosing anything. All
-products are proposals (`"status": "suggested"`) until checked against the EKZ price sheet.
+`products` in the same file lists the dynamic products: EKZ Energie Dynamisch with EKZ Netz 400D (2026)
+or with one of its four clusters (2027). They are proposals until checked against the EKZ price sheet.
 
 EKZ lists two cantonal fees for Zurich: 0.16 Rp./kWh up to 500 MWh a year, and CHF 66.67 per month
-above, which is `optional`. Menzingen (ZG) has its own fee of 0.49 Rp./kWh; EKZ lists no cantonal fee
-for Zug.
-
-A dynamic product also has every component per quarter hour, in the format of HDN 2025, chapter 7.4:
-`https://data.strompreise-schweiz.ch/ekz/products/<id>/latest.json` holds today and, once published,
-tomorrow.
+above, which a household does not pay. Menzingen (ZG) has its own fee of 0.49 Rp./kWh; EKZ lists no
+cantonal fee for Zug.
 
 ## Tariffs
 
@@ -59,8 +50,8 @@ tomorrow.
 | Day prices of a dynamic tariff, today and tomorrow | `https://data.strompreise-schweiz.ch/ekz/tariffs/current/<tariff>.json` |
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/ekz/tariffs/<year>/<tariff>/<date>.json` |
 
-The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`, `products`
-and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
+The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`, `basicSupply`,
+`products` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
 its day prices. These are an addition to the yearly file: `tariffs/2026/<tariff>/` holds the days of
 the tariff `<tariff>` in `tariffs/2026.json`. The dynamic tariffs of EKZ are
 `electricity-ekz-energie-dynamisch`, `grid-ekz-netz-400d-…` (2026) and the four grid clusters (2027).
