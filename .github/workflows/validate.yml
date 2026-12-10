@@ -5,7 +5,6 @@ on:
     paths-ignore:
       - "data/sources/days/**"
       - "data/tariffs/*/**"
-      - "data/products/**"
   pull_request:
 
 permissions:
@@ -13,4 +12,4 @@ permissions:
 
 jobs:
   validate:
-    uses: Strompreise-Schweiz/tariff-core/.github/workflows/reusable-validate.yml@main
+    uses: Strompreise-Schweiz/tariff-core/.github/workflows/reusable-validate.yml@v11
