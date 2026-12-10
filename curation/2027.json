@@ -1,118 +1,74 @@
 {
   "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/curation/v1.schema.json",
   "year": 2027,
-  "products": [
+  "customerGroups": [
     {
       "id": "standard",
       "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST",
-      "default": true,
-      "note": "Electricity and grid are the tariffs EKZ marks with standardBasegroup. Metering and fees are proposed, not yet checked against the price sheet.",
-      "components": {
-        "electricity": "electricity-ekz-energie-erneuerbar",
-        "grid": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-        "metering": {
-          "tariff": "metering-messung-direkt-netzebene-7",
-          "options": [
-            "metering-messung-indirekt-netzebene-7",
-            "metering-virtueller-messpunkt"
-          ],
-          "howToFind": "Depends on the connection. Direct metering is the usual case for a household."
-        }
-      },
-      "regionalFees": {
-        "optional": [
-          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
-        ],
-        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
-      }
+      "excludeRegionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
+      ],
+      "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     },
     {
       "id": "dynamisch-400d-cluster-1",
       "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 1",
-      "status": "suggested",
-      "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7",
+      "excludeRegionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
+      ],
       "selection": {
         "kind": "grid-cluster",
         "value": "1",
         "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
       },
-      "components": {
-        "electricity": "electricity-ekz-energie-dynamisch",
-        "grid": "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7",
-        "metering": "metering-messung-direkt-netzebene-7"
-      },
-      "regionalFees": {
-        "optional": [
-          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
-        ],
-        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
-      }
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     },
     {
       "id": "dynamisch-400d-cluster-2",
       "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 2",
-      "status": "suggested",
-      "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7",
+      "excludeRegionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
+      ],
       "selection": {
         "kind": "grid-cluster",
         "value": "2",
         "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
       },
-      "components": {
-        "electricity": "electricity-ekz-energie-dynamisch",
-        "grid": "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7",
-        "metering": "metering-messung-direkt-netzebene-7"
-      },
-      "regionalFees": {
-        "optional": [
-          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
-        ],
-        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
-      }
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     },
     {
       "id": "dynamisch-400d-cluster-3",
       "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 3",
-      "status": "suggested",
-      "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7",
+      "excludeRegionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
+      ],
       "selection": {
         "kind": "grid-cluster",
         "value": "3",
         "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
       },
-      "components": {
-        "electricity": "electricity-ekz-energie-dynamisch",
-        "grid": "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7",
-        "metering": "metering-messung-direkt-netzebene-7"
-      },
-      "regionalFees": {
-        "optional": [
-          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
-        ],
-        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
-      }
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     },
     {
       "id": "dynamisch-400d-cluster-4",
       "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 4",
-      "status": "suggested",
-      "note": "Proposed from the yearly file, not yet checked against the price sheet. Direct metering at network level 7. The regional fees are listed by canton and municipality, apart from the total.",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7",
+      "excludeRegionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
+      ],
       "selection": {
         "kind": "grid-cluster",
         "value": "4",
         "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
       },
-      "components": {
-        "electricity": "electricity-ekz-energie-dynamisch",
-        "grid": "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7",
-        "metering": "metering-messung-direkt-netzebene-7"
-      },
-      "regionalFees": {
-        "optional": [
-          "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
-        ],
-        "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is optional. EKZ lists no cantonal fee for Menzingen (ZG)."
-      }
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     }
   ]
 }
