@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/publications/v1.schema.json",
+  "source": "electricity-dynamic",
+  "publications": [
+    {"date":"2026-12-11","retrieved_at":"2026-12-11T17:33:29+01:00","publication_timestamp":"2026-12-11T14:02:28+01:00","intervals":96,"priced":96,"complete":true},
+    {"date":"2026-12-12","retrieved_at":"2026-12-11T17:33:29+01:00","publication_timestamp":"2026-12-11T14:02:28+01:00","intervals":1,"priced":0,"complete":false},
+    {"date":"2026-12-12","retrieved_at":"2026-12-11T17:33:29+01:00","publication_timestamp":"2025-12-18T15:00:03+01:00","intervals":96,"priced":0,"complete":false}
+  ]
+}
