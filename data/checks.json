@@ -6,7 +6,7 @@
     "errors": 0,
     "warnings": 10,
     "accepted": 0,
-    "incompleteDays": 1
+    "incompleteDays": 0
   },
   "vseDefinitions": {
     "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
@@ -86,12 +86,12 @@
         "id": "grid-400d",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D_inclFees",
         "enabled": true,
-        "days": 34,
+        "days": 35,
         "first": "2026-11-08",
-        "last": "2026-12-11",
+        "last": "2026-12-12",
         "smartgridready": {
           "v1": {
-            "valid": 34,
+            "valid": 35,
             "invalid": 0,
             "latest": {
               "valid": true,
@@ -101,7 +101,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 34,
+            "invalid": 35,
             "latest": {
               "valid": false,
               "errors": 96,
@@ -120,12 +120,12 @@
         "id": "integrated-400d",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=integrated_400D",
         "enabled": true,
-        "days": 34,
+        "days": 35,
         "first": "2026-11-08",
-        "last": "2026-12-11",
+        "last": "2026-12-12",
         "smartgridready": {
           "v1": {
-            "valid": 34,
+            "valid": 35,
             "invalid": 0,
             "latest": {
               "valid": true,
@@ -135,7 +135,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 34,
+            "invalid": 35,
             "latest": {
               "valid": false,
               "errors": 96,
@@ -477,14 +477,7 @@
         "2027/electricity-ekz-energie-dynamisch"
       ],
       "days": 35,
-      "incomplete": [
-        {
-          "date": "2026-12-12",
-          "issues": [
-            "96 of 96 intervals have no price per kWh"
-          ]
-        }
-      ],
+      "incomplete": [],
       "notes": [],
       "withoutTariff": []
     },
@@ -493,7 +486,7 @@
       "tariffs": [
         "2026/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 34,
+      "days": 35,
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
@@ -501,7 +494,7 @@
     {
       "id": "integrated-400d",
       "tariffs": [],
-      "days": 34,
+      "days": 35,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -538,7 +531,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     {
