@@ -18,17 +18,17 @@ Everything is listed in `https://data.strompreise-schweiz.ch/ekz/index.json`.
 | Folder | Holds | Changed by |
 |---|---|---|
 | [`config/source.json`](config/source.json) | where the data comes from | a person |
-| `curation/<year>.json` | corrections and customer groups, each with a reason | a person |
+| `curation/<year>.json` | corrections and products, each with a reason | a person |
 | `data/sources/` | the files of EKZ, unchanged: `ekz-all.json` and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected, with the day prices of the dynamic tariffs | GitHub Actions |
 | [`data/checks.json`](data/checks.json) | what is wrong with all of the above | GitHub Actions |
 
-## Customer groups
+## Products
 
-`customerGroups` in `https://data.strompreise-schweiz.ch/ekz/tariffs/<year>.json` says which tariffs
+`products` in `https://data.strompreise-schweiz.ch/ekz/tariffs/<year>.json` says which tariffs
 belong together. `standard` is the basic supply of a household: the electricity and grid tariff the
 utility marks with `standardBasegroup`, the usual metering tariff and the regional fees. Only ids,
-nothing is summed. A customer of a group pays electricity + grid + metering + every entry of its
+nothing is summed. A customer of a product pays electricity + grid + metering + every entry of its
 `regionalFees` tariffs for their canton and municipality. `derived` names what was read from the names
 of the tariffs.
 
@@ -36,7 +36,7 @@ Besides `standard`, the curation adds the dynamic tariffs: EKZ Energie Dynamisch
 (2026) or with one of its four clusters (2027). They are not checked against the price sheet yet.
 
 EKZ lists two cantonal fees for Zurich: 0.16 Rp./kWh up to 500 MWh a year, and CHF 66.67 per month
-above, which the groups exclude. Menzingen (ZG) has its own fee of 0.49 Rp./kWh; EKZ lists no cantonal
+above, which the products exclude. Menzingen (ZG) has its own fee of 0.49 Rp./kWh; EKZ lists no cantonal
 fee for Zug.
 
 ## Fixing the data
@@ -58,7 +58,7 @@ fee for Zug.
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/ekz/tariffs/<year>/<tariff>/<date>.json` |
 
 The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`,
-`customerGroups` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
+`products` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
 its day prices. These are an addition to the yearly file: `tariffs/2026/<tariff>/` holds the days of
 the tariff `<tariff>` in `tariffs/2026.json`. The dynamic tariffs of EKZ are
 `electricity-ekz-energie-dynamisch`, `grid-ekz-netz-400d-…` (2026) and the four grid clusters (2027).
@@ -76,7 +76,7 @@ but not published as a tariff: a program that adds energy and grid gets the same
 From 2027 the grid tariff 400D has four variants. A cluster is a group of transformer stations with a
 similar load pattern, not a region. EKZ assigns each customer for one tariff year and shows the
 assignment in myEKZ. EKZ publishes no list, so it cannot be derived from an address or municipality.
-Use the customer group of your cluster.
+Use the product of your cluster.
 
 Format details: [`SCHEMA.md`](https://github.com/Strompreise-Schweiz/tariff-core/blob/main/SCHEMA.md).
 

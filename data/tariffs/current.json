@@ -3,11 +3,11 @@
   "dsoName": "EKZ",
   "dsoNumber": 10153012345,
   "_meta": {
-    "schemaVersion": "6.0",
+    "schemaVersion": "7.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "11.1.0",
+      "version": "12.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -1078,7 +1078,7 @@
       "id": "regional-fees-gemeinde-und-kantonalabgaben-321f8a"
     }
   ],
-  "customerGroups": [
+  "products": [
     {
       "id": "standard",
       "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST",

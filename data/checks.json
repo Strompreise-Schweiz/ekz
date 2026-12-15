@@ -231,7 +231,7 @@
         }
       ],
       "excluded": [],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST",
@@ -337,7 +337,7 @@
         }
       ],
       "excluded": [],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST",

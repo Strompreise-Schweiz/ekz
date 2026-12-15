@@ -26,6 +26,6 @@ concurrency:
 
 jobs:
   update:
-    uses: Strompreise-Schweiz/tariff-core/.github/workflows/reusable-update.yml@v11
+    uses: Strompreise-Schweiz/tariff-core/.github/workflows/reusable-update.yml@v12
     with:
       fetch: tariffs
