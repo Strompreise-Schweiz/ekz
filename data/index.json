@@ -43,13 +43,13 @@
       "tariffs": [
         "electricity-ekz-energie-dynamisch"
       ],
-      "days": 6,
+      "days": 7,
       "window_days": 30,
       "usual_lead_minutes": 368,
       "latest_lead_minutes": -842,
       "last": {
-        "date": "2026-12-16",
-        "published_at": "2026-12-15T17:51:10+01:00",
+        "date": "2026-12-17",
+        "published_at": "2026-12-16T17:51:14+01:00",
         "basis": "utility",
         "lead_minutes": 369
       },
@@ -61,13 +61,13 @@
       "tariffs": [
         "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 6,
+      "days": 7,
       "window_days": 30,
       "usual_lead_minutes": 368,
       "latest_lead_minutes": -885,
       "last": {
-        "date": "2026-12-16",
-        "published_at": "2026-12-15T17:51:11+01:00",
+        "date": "2026-12-17",
+        "published_at": "2026-12-16T17:51:14+01:00",
         "basis": "utility",
         "lead_minutes": 369
       },
@@ -77,13 +77,13 @@
       "source": "integrated-400d",
       "name": "EKZ 400D integrated (2026)",
       "tariffs": [],
-      "days": 6,
+      "days": 7,
       "window_days": 30,
       "usual_lead_minutes": 368,
       "latest_lead_minutes": -885,
       "last": {
-        "date": "2026-12-16",
-        "published_at": "2026-12-15T17:51:11+01:00",
+        "date": "2026-12-17",
+        "published_at": "2026-12-16T17:51:14+01:00",
         "basis": "utility",
         "lead_minutes": 369
       },
