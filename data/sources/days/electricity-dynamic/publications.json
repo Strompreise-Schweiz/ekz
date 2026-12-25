@@ -586,6 +586,8 @@
     {"date":"2026-12-26","retrieved_at":"2026-12-25T10:10:23+01:00","publication_timestamp":"2026-12-24T17:50:06+01:00","intervals":1,"priced":0,"complete":false},
     {"date":"2026-12-26","retrieved_at":"2026-12-25T10:10:23+01:00","publication_timestamp":"2025-12-18T15:00:08+01:00","intervals":96,"priced":0,"complete":false},
     {"date":"2026-12-26","retrieved_at":"2026-12-25T11:10:21+01:00","publication_timestamp":"2026-12-24T17:50:06+01:00","intervals":1,"priced":0,"complete":false},
-    {"date":"2026-12-26","retrieved_at":"2026-12-25T11:10:21+01:00","publication_timestamp":"2025-12-18T15:00:08+01:00","intervals":96,"priced":0,"complete":false}
+    {"date":"2026-12-26","retrieved_at":"2026-12-25T11:10:21+01:00","publication_timestamp":"2025-12-18T15:00:08+01:00","intervals":96,"priced":0,"complete":false},
+    {"date":"2026-12-26","retrieved_at":"2026-12-25T12:10:27+01:00","publication_timestamp":"2026-12-24T17:50:06+01:00","intervals":1,"priced":0,"complete":false},
+    {"date":"2026-12-26","retrieved_at":"2026-12-25T12:10:28+01:00","publication_timestamp":"2025-12-18T15:00:08+01:00","intervals":96,"priced":0,"complete":false}
   ]
 }
