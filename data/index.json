@@ -43,15 +43,15 @@
       "tariffs": [
         "electricity-ekz-energie-dynamisch"
       ],
-      "days": 15,
+      "days": 16,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -842,
       "last": {
-        "date": "2026-12-25",
-        "published_at": "2026-12-24T17:50:06+01:00",
+        "date": "2026-12-26",
+        "published_at": "2026-12-25T17:50:42+01:00",
         "basis": "utility",
-        "lead_minutes": 370
+        "lead_minutes": 369
       },
       "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/electricity-dynamic/publications.json"
     },
@@ -61,15 +61,15 @@
       "tariffs": [
         "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 15,
+      "days": 16,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -885,
       "last": {
-        "date": "2026-12-25",
-        "published_at": "2026-12-24T17:50:06+01:00",
+        "date": "2026-12-26",
+        "published_at": "2026-12-25T17:50:43+01:00",
         "basis": "utility",
-        "lead_minutes": 370
+        "lead_minutes": 369
       },
       "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/grid-400d/publications.json"
     },
@@ -77,15 +77,15 @@
       "source": "integrated-400d",
       "name": "EKZ 400D integrated (2026)",
       "tariffs": [],
-      "days": 15,
+      "days": 16,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -885,
       "last": {
-        "date": "2026-12-25",
-        "published_at": "2026-12-24T17:50:06+01:00",
+        "date": "2026-12-26",
+        "published_at": "2026-12-25T17:50:43+01:00",
         "basis": "utility",
-        "lead_minutes": 370
+        "lead_minutes": 369
       },
       "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/integrated-400d/publications.json"
     }
