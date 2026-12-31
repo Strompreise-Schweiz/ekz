@@ -1,0 +1,7 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/publications/v1.schema.json",
+  "source": "grid-400d-cluster-3",
+  "publications": [
+    {"date":"2027-01-01","retrieved_at":"2026-12-31T18:10:22+01:00","publication_timestamp":"2026-12-31T17:53:31+01:00","intervals":96,"priced":96,"complete":true}
+  ]
+}

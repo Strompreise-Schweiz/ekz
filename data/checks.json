@@ -52,12 +52,12 @@
         "id": "electricity-dynamic",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_dynamic",
         "enabled": true,
-        "days": 54,
+        "days": 55,
         "first": "2026-11-08",
-        "last": "2026-12-31",
+        "last": "2027-01-01",
         "smartgridready": {
           "v1": {
-            "valid": 54,
+            "valid": 55,
             "invalid": 0,
             "latest": {
               "valid": true,
@@ -67,7 +67,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 54,
+            "invalid": 55,
             "latest": {
               "valid": false,
               "errors": 96,
@@ -154,33 +154,137 @@
         "id": "grid-400d-cluster-1",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D1_inclFees",
         "enabled": true,
-        "days": 0,
-        "first": null,
-        "last": null
+        "days": 1,
+        "first": "2027-01-01",
+        "last": "2027-01-01",
+        "smartgridready": {
+          "v1": {
+            "valid": 1,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 1,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/grid",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "grid-400d-cluster-2",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D2_inclFees",
         "enabled": true,
-        "days": 0,
-        "first": null,
-        "last": null
+        "days": 1,
+        "first": "2027-01-01",
+        "last": "2027-01-01",
+        "smartgridready": {
+          "v1": {
+            "valid": 1,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 1,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/grid",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "grid-400d-cluster-3",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D3_inclFees",
         "enabled": true,
-        "days": 0,
-        "first": null,
-        "last": null
+        "days": 1,
+        "first": "2027-01-01",
+        "last": "2027-01-01",
+        "smartgridready": {
+          "v1": {
+            "valid": 1,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 1,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/grid",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "grid-400d-cluster-4",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D4_inclFees",
         "enabled": true,
-        "days": 0,
-        "first": null,
-        "last": null
+        "days": 1,
+        "first": "2027-01-01",
+        "last": "2027-01-01",
+        "smartgridready": {
+          "v1": {
+            "valid": 1,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 1,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/grid",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       }
     ]
   },
@@ -476,7 +580,7 @@
         "2026/electricity-ekz-energie-dynamisch",
         "2027/electricity-ekz-energie-dynamisch"
       ],
-      "days": 54,
+      "days": 55,
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
@@ -559,7 +663,7 @@
       "tariffs": [
         "2027/grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 0,
+      "days": 1,
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
@@ -569,7 +673,7 @@
       "tariffs": [
         "2027/grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 0,
+      "days": 1,
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
@@ -579,7 +683,7 @@
       "tariffs": [
         "2027/grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 0,
+      "days": 1,
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
@@ -589,7 +693,7 @@
       "tariffs": [
         "2027/grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 0,
+      "days": 1,
       "incomplete": [],
       "notes": [],
       "withoutTariff": []

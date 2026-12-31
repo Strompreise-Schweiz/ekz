@@ -20,7 +20,8 @@
         "tariff": "electricity-ekz-energie-dynamisch",
         "name": "EKZ Energie Dynamisch",
         "years": [
-          2026
+          2026,
+          2027
         ],
         "latest": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/electricity-ekz-energie-dynamisch.json",
         "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/tariffs/{year}/electricity-ekz-energie-dynamisch/{date}.json"
@@ -33,6 +34,42 @@
         ],
         "latest": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7.json",
         "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/tariffs/{year}/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7/{date}.json"
+      },
+      {
+        "tariff": "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7",
+        "name": "EKZ Netz 400D Cluster 1 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/tariffs/{year}/grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7/{date}.json"
+      },
+      {
+        "tariff": "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7",
+        "name": "EKZ Netz 400D Cluster 2 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/tariffs/{year}/grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7/{date}.json"
+      },
+      {
+        "tariff": "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7",
+        "name": "EKZ Netz 400D Cluster 3 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/tariffs/{year}/grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7/{date}.json"
+      },
+      {
+        "tariff": "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7",
+        "name": "EKZ Netz 400D Cluster 4 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz/main/data/tariffs/{year}/grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7/{date}.json"
       }
     ]
   },
@@ -43,15 +80,15 @@
       "tariffs": [
         "electricity-ekz-energie-dynamisch"
       ],
-      "days": 21,
+      "days": 22,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -842,
       "last": {
-        "date": "2026-12-31",
-        "published_at": "2026-12-30T17:50:59+01:00",
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:26+01:00",
         "basis": "utility",
-        "lead_minutes": 369
+        "lead_minutes": 367
       },
       "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/electricity-dynamic/publications.json"
     },
@@ -88,6 +125,78 @@
         "lead_minutes": 369
       },
       "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/integrated-400d/publications.json"
+    },
+    {
+      "source": "grid-400d-cluster-1",
+      "name": "EKZ Netz 400D Cluster 1 including fees",
+      "tariffs": [
+        "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 366,
+      "latest_lead_minutes": 366,
+      "last": {
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:32+01:00",
+        "basis": "utility",
+        "lead_minutes": 366
+      },
+      "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/grid-400d-cluster-1/publications.json"
+    },
+    {
+      "source": "grid-400d-cluster-2",
+      "name": "EKZ Netz 400D Cluster 2 including fees",
+      "tariffs": [
+        "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 366,
+      "latest_lead_minutes": 366,
+      "last": {
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:32+01:00",
+        "basis": "utility",
+        "lead_minutes": 366
+      },
+      "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/grid-400d-cluster-2/publications.json"
+    },
+    {
+      "source": "grid-400d-cluster-3",
+      "name": "EKZ Netz 400D Cluster 3 including fees",
+      "tariffs": [
+        "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 366,
+      "latest_lead_minutes": 366,
+      "last": {
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:31+01:00",
+        "basis": "utility",
+        "lead_minutes": 366
+      },
+      "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/grid-400d-cluster-3/publications.json"
+    },
+    {
+      "source": "grid-400d-cluster-4",
+      "name": "EKZ Netz 400D Cluster 4 including fees",
+      "tariffs": [
+        "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": 366,
+      "latest_lead_minutes": 366,
+      "last": {
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:32+01:00",
+        "basis": "utility",
+        "lead_minutes": 366
+      },
+      "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/grid-400d-cluster-4/publications.json"
     }
   ]
 }
