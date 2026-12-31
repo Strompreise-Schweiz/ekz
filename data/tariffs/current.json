@@ -10,7 +10,7 @@
       "version": "12.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
-    "year": 2026,
+    "year": 2027,
     "pricesExcludeVat": true,
     "source": [
       {
@@ -28,10 +28,10 @@
       "tariffType": "electricity",
       "standardBasegroup": true,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
-      "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
+      "customerType": "Privat- und Geschäftskunden",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_standard",
       "prices": {
         "base": {
@@ -56,7 +56,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.133,
+            "price": 0.13,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -79,7 +79,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.09,
+            "price": 0.088,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -99,7 +99,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.133,
+            "price": 0.13,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -111,8 +111,8 @@
       "tariffType": "electricity",
       "standardBasegroup": false,
       "tariffForm": "dynamic",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_dynamic",
@@ -133,8 +133,8 @@
       "tariffType": "electricity",
       "standardBasegroup": false,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Öffentliche Beleuchtung von Staats- und Gemeindestrassen",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_lighting",
@@ -161,7 +161,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.133,
+            "price": 0.13,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -184,7 +184,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.09,
+            "price": 0.088,
             "priceUnit": "CHF/kWh"
           },
           {
@@ -204,7 +204,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.133,
+            "price": 0.13,
             "priceUnit": "CHF/kWh"
           }
         ]
@@ -212,96 +212,13 @@
       "id": "electricity-ekz-energie-beleuchtung"
     },
     {
-      "tariffName": "EKZ Energie Business Erneuerbar",
-      "tariffType": "electricity",
-      "standardBasegroup": false,
-      "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
-      "comment": "ohne MwSt.",
-      "customerType": "Geschäftskunden ab 100'000 kWh/a",
-      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_business",
-      "prices": {
-        "base": {
-          "price": 0,
-          "priceUnit": "CHF/M"
-        },
-        "energy": [
-          {
-            "months": [
-              "Jan",
-              "Feb",
-              "Mar"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.133,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.09,
-            "priceUnit": "CHF/kWh"
-          },
-          {
-            "months": [
-              "Oct",
-              "Nov",
-              "Dec"
-            ],
-            "weekdays": [
-              "Mo",
-              "Tu",
-              "We",
-              "Th",
-              "Fr",
-              "Sa",
-              "Su"
-            ],
-            "from": "00:00",
-            "to": "23:59",
-            "price": 0.133,
-            "priceUnit": "CHF/kWh"
-          }
-        ]
-      },
-      "id": "electricity-ekz-energie-business-erneuerbar"
-    },
-    {
       "customerVoltageLevel": 7,
       "tariffName": "EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
       "tariffType": "grid",
       "standardBasegroup": true,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400ST_inclFees",
@@ -315,13 +232,13 @@
             "weekdays": [],
             "from": "00:00",
             "to": "00:00",
-            "price": 0.1098,
+            "price": 0.1065,
             "priceUnit": "CHF/kWh",
             "months": []
           }
         ],
         "refundStorage": {
-          "price": 0.1098,
+          "price": 0.1065,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400ST"
         }
@@ -334,8 +251,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400F_inclFees",
@@ -349,13 +266,13 @@
             "weekdays": [],
             "from": "00:00",
             "to": "00:00",
-            "price": 0.1053,
+            "price": 0.102,
             "priceUnit": "CHF/kWh",
             "months": []
           }
         ],
         "refundStorage": {
-          "price": 0.1053,
+          "price": 0.102,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400F"
         }
@@ -368,8 +285,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400WP_inclFees",
@@ -383,13 +300,13 @@
             "weekdays": [],
             "from": "00:00",
             "to": "00:00",
-            "price": 0.0948,
+            "price": 0.093,
             "priceUnit": "CHF/kWh",
             "months": []
           }
         ],
         "refundStorage": {
-          "price": 0.0948,
+          "price": 0.093,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400WP"
         }
@@ -398,31 +315,115 @@
     },
     {
       "customerVoltageLevel": 7,
-      "tariffName": "EKZ Netz 400D + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+      "tariffName": "EKZ Netz 400D Cluster 1 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "dynamic",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
-      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D_inclFees",
+      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D1_inclFees",
       "prices": {
         "base": {
           "price": 0,
           "priceUnit": "CHF/M"
         },
         "refundStorage": {
-          "price": 0.1098,
+          "price": 0.1065,
           "priceUnit": "CHF/kWh",
-          "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400D"
+          "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400D1"
         },
         "dynamic": {
-          "url": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7.json",
-          "sourceUrl": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D_inclFees"
+          "url": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7.json",
+          "sourceUrl": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D1_inclFees"
         }
       },
-      "id": "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
+      "id": "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "EKZ Netz 400D Cluster 2 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "ohne MwSt.",
+      "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
+      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D2_inclFees",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "refundStorage": {
+          "price": 0.1065,
+          "priceUnit": "CHF/kWh",
+          "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400D2"
+        },
+        "dynamic": {
+          "url": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7.json",
+          "sourceUrl": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D2_inclFees"
+        }
+      },
+      "id": "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "EKZ Netz 400D Cluster 3 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "ohne MwSt.",
+      "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
+      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D3_inclFees",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "refundStorage": {
+          "price": 0.1065,
+          "priceUnit": "CHF/kWh",
+          "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400D3"
+        },
+        "dynamic": {
+          "url": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7.json",
+          "sourceUrl": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D3_inclFees"
+        }
+      },
+      "id": "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7"
+    },
+    {
+      "customerVoltageLevel": 7,
+      "tariffName": "EKZ Netz 400D Cluster 4 + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+      "tariffType": "grid",
+      "standardBasegroup": false,
+      "tariffForm": "dynamic",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "comment": "ohne MwSt.",
+      "customerType": "Privat- und Geschäftskunden bis 100'000 kWh/a",
+      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D4_inclFees",
+      "prices": {
+        "base": {
+          "price": 0,
+          "priceUnit": "CHF/M"
+        },
+        "refundStorage": {
+          "price": 0.1065,
+          "priceUnit": "CHF/kWh",
+          "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400D4"
+        },
+        "dynamic": {
+          "url": "https://data.strompreise-schweiz.ch/ekz/tariffs/current/grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7.json",
+          "sourceUrl": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D4_inclFees"
+        }
+      },
+      "id": "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7"
     },
     {
       "customerVoltageLevel": 7,
@@ -430,8 +431,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Öffentliche Beleuchtung von Staats- und Gemeindestrassen",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400B_inclFees",
@@ -445,13 +446,13 @@
             "weekdays": [],
             "from": "00:00",
             "to": "00:00",
-            "price": 0.1078,
+            "price": 0.1055,
             "priceUnit": "CHF/kWh",
             "months": []
           }
         ],
         "refundStorage": {
-          "price": 0.1078,
+          "price": 0.1055,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400B"
         }
@@ -464,8 +465,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt., die mehrbezogene Blindenergie ist erst bei Unterschreitung des Grenzwerts des Leistungsfaktors cos(phi) = 0.92 zu bezahlen",
       "customerType": "Geschäftskunden ab 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400L_inclFees",
@@ -501,7 +502,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0503,
+            "price": 0.047,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -530,7 +531,7 @@
             ],
             "from": "07:00",
             "to": "20:00",
-            "price": 12.1,
+            "price": 12.15,
             "priceUnit": "CHF/kW/M"
           }
         ],
@@ -564,7 +565,7 @@
           }
         ],
         "refundStorage": {
-          "price": 0.0503,
+          "price": 0.047,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400L"
         }
@@ -577,8 +578,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt., die mehrbezogene Blindenergie ist erst bei Unterschreitung des Grenzwerts des Leistungsfaktors cos(phi) = 0.92 zu bezahlen",
       "customerType": "Geschäftskunden ab 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400LS_inclFees",
@@ -614,7 +615,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0823,
+            "price": 0.0815,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -643,7 +644,7 @@
             ],
             "from": "07:00",
             "to": "20:00",
-            "price": 4.75,
+            "price": 4.9,
             "priceUnit": "CHF/kW/M"
           }
         ],
@@ -677,7 +678,7 @@
           }
         ],
         "refundStorage": {
-          "price": 0.0823,
+          "price": 0.0815,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_400LS"
         }
@@ -690,8 +691,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt., die mehrbezogene Blindenergie ist erst bei Unterschreitung des Grenzwerts des Leistungsfaktors cos(phi) = 0.92 zu bezahlen",
       "customerType": "Geschäftskunden ab 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_16L_inclFees",
@@ -727,7 +728,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0428,
+            "price": 0.0395,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -756,7 +757,7 @@
             ],
             "from": "07:00",
             "to": "20:00",
-            "price": 8.95,
+            "price": 8,
             "priceUnit": "CHF/kW/M"
           }
         ],
@@ -790,7 +791,7 @@
           }
         ],
         "refundStorage": {
-          "price": 0.0428,
+          "price": 0.0395,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_16L"
         }
@@ -803,8 +804,8 @@
       "tariffType": "grid",
       "standardBasegroup": false,
       "tariffForm": "multilevel",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt., die mehrbezogene Blindenergie ist erst bei Unterschreitung des Grenzwerts des Leistungsfaktors cos(phi) = 0.92 zu bezahlen",
       "customerType": "Geschäftskunden ab 100'000 kWh/a",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_16LS_inclFees",
@@ -840,7 +841,7 @@
             ],
             "from": "00:00",
             "to": "23:59",
-            "price": 0.0653,
+            "price": 0.0605,
             "priceUnit": "CHF/kWh"
           }
         ],
@@ -869,7 +870,7 @@
             ],
             "from": "07:00",
             "to": "20:00",
-            "price": 3.8,
+            "price": 3.5,
             "priceUnit": "CHF/kW/M"
           }
         ],
@@ -903,7 +904,7 @@
           }
         ],
         "refundStorage": {
-          "price": 0.0653,
+          "price": 0.0605,
           "priceUnit": "CHF/kWh",
           "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=refund_16LS"
         }
@@ -915,14 +916,14 @@
       "tariffType": "metering",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Kunden mit entsprechendem Messpunkt",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=metering_directNE7",
       "prices": {
         "base": {
-          "price": 5,
+          "price": 6.2,
           "priceUnit": "CHF/M"
         }
       },
@@ -933,8 +934,8 @@
       "tariffType": "metering",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Kunden mit entsprechendem Messpunkt",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=metering_indirectNE7",
@@ -951,8 +952,8 @@
       "tariffType": "metering",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Kunden mit entsprechendem Messpunkt",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=metering_indirectNE5",
@@ -969,8 +970,8 @@
       "tariffType": "metering",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Kunden mit entsprechendem Messpunkt",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=metering_virtual",
@@ -987,8 +988,8 @@
       "tariffType": "regional_fees",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden, sofern zutreffend",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=regional_fees_lt500MWh_ZH",
@@ -1017,8 +1018,8 @@
       "tariffType": "regional_fees",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden, sofern zutreffend",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=regional_fees_Menzingen",
@@ -1048,8 +1049,8 @@
       "tariffType": "regional_fees",
       "standardBasegroup": false,
       "tariffForm": "constant",
-      "startDate": "2026-01-01",
-      "endDate": "2026-12-31",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
       "comment": "ohne MwSt.",
       "customerType": "Privat- und Geschäftskunden, sofern zutreffend",
       "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=regional_fees_gt500MWh_ZH",
@@ -1097,11 +1098,11 @@
       "note": "EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     },
     {
-      "id": "dynamisch-400d",
-      "name": "EKZ Energie Dynamisch + EKZ Netz 400D",
+      "id": "dynamisch-400d-cluster-1",
+      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 1",
       "basis": "curation",
       "electricity": "electricity-ekz-energie-dynamisch",
-      "grid": "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
+      "grid": "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7",
       "metering": "metering-messung-direkt-netzebene-7",
       "regionalFees": [
         "regional-fees-gemeinde-und-kantonalabgaben-94a342",
@@ -1111,6 +1112,77 @@
         "metering",
         "regionalFees"
       ],
+      "selection": {
+        "kind": "grid-cluster",
+        "value": "1",
+        "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
+      },
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
+    },
+    {
+      "id": "dynamisch-400d-cluster-2",
+      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 2",
+      "basis": "curation",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7",
+      "metering": "metering-messung-direkt-netzebene-7",
+      "regionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-94a342",
+        "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ],
+      "selection": {
+        "kind": "grid-cluster",
+        "value": "2",
+        "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
+      },
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
+    },
+    {
+      "id": "dynamisch-400d-cluster-3",
+      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 3",
+      "basis": "curation",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7",
+      "metering": "metering-messung-direkt-netzebene-7",
+      "regionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-94a342",
+        "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ],
+      "selection": {
+        "kind": "grid-cluster",
+        "value": "3",
+        "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
+      },
+      "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
+    },
+    {
+      "id": "dynamisch-400d-cluster-4",
+      "name": "EKZ Energie Dynamisch + EKZ Netz 400D Cluster 4",
+      "basis": "curation",
+      "electricity": "electricity-ekz-energie-dynamisch",
+      "grid": "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7",
+      "metering": "metering-messung-direkt-netzebene-7",
+      "regionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-94a342",
+        "regional-fees-gemeinde-und-kantonalabgaben-2084c8"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ],
+      "selection": {
+        "kind": "grid-cluster",
+        "value": "4",
+        "howToFind": "EKZ assigns the cluster per tariff year and shows it in myEKZ."
+      },
       "note": "Not checked against the price sheet yet. EKZ publishes two tariffs named Gemeinde- und Kantonalabgaben for ZH: 0.16 Rp./kWh up to 500 MWh a year (94a342) and CHF 66.67 per month above (321f8a). A household is below 500 MWh, so 321f8a is excluded. EKZ lists no cantonal fee for Menzingen (ZG)."
     }
   ]
