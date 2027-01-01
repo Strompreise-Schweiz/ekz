@@ -80,15 +80,15 @@
       "tariffs": [
         "electricity-ekz-energie-dynamisch"
       ],
-      "days": 22,
+      "days": 23,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -842,
       "last": {
-        "date": "2027-01-01",
-        "published_at": "2026-12-31T17:53:26+01:00",
+        "date": "2027-01-02",
+        "published_at": "2027-01-01T17:53:48+01:00",
         "basis": "utility",
-        "lead_minutes": 367
+        "lead_minutes": 366
       },
       "log": "https://data.strompreise-schweiz.ch/ekz/sources/days/electricity-dynamic/publications.json"
     },
@@ -132,13 +132,13 @@
       "tariffs": [
         "grid-ekz-netz-400d-cluster-1-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 1,
+      "days": 2,
       "window_days": 30,
       "usual_lead_minutes": 366,
       "latest_lead_minutes": 366,
       "last": {
-        "date": "2027-01-01",
-        "published_at": "2026-12-31T17:53:32+01:00",
+        "date": "2027-01-02",
+        "published_at": "2027-01-01T17:53:50+01:00",
         "basis": "utility",
         "lead_minutes": 366
       },
@@ -150,13 +150,13 @@
       "tariffs": [
         "grid-ekz-netz-400d-cluster-2-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 1,
+      "days": 2,
       "window_days": 30,
       "usual_lead_minutes": 366,
       "latest_lead_minutes": 366,
       "last": {
-        "date": "2027-01-01",
-        "published_at": "2026-12-31T17:53:32+01:00",
+        "date": "2027-01-02",
+        "published_at": "2027-01-01T17:53:50+01:00",
         "basis": "utility",
         "lead_minutes": 366
       },
@@ -168,13 +168,13 @@
       "tariffs": [
         "grid-ekz-netz-400d-cluster-3-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 1,
+      "days": 2,
       "window_days": 30,
       "usual_lead_minutes": 366,
       "latest_lead_minutes": 366,
       "last": {
-        "date": "2027-01-01",
-        "published_at": "2026-12-31T17:53:31+01:00",
+        "date": "2027-01-02",
+        "published_at": "2027-01-01T17:53:50+01:00",
         "basis": "utility",
         "lead_minutes": 366
       },
@@ -186,13 +186,13 @@
       "tariffs": [
         "grid-ekz-netz-400d-cluster-4-sdl-stromreserve-solidarisierte-kost-ne7"
       ],
-      "days": 1,
+      "days": 2,
       "window_days": 30,
       "usual_lead_minutes": 366,
       "latest_lead_minutes": 366,
       "last": {
-        "date": "2027-01-01",
-        "published_at": "2026-12-31T17:53:32+01:00",
+        "date": "2027-01-02",
+        "published_at": "2027-01-01T17:53:48+01:00",
         "basis": "utility",
         "lead_minutes": 366
       },
